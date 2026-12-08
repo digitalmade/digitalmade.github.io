@@ -176,6 +176,17 @@ p { margin: 0; max-width: 64ch; text-wrap: pretty; }
 .principles b { display: block; }
 .principles span { color: var(--ink-2); font-size: 0.975rem; }
 
+/* hand-made band: the 2016 welding photo, pixels at the weld */
+.weld { background: var(--ink); color: #f4f1ee; }
+.weld-fig { position: relative; margin: 0; height: clamp(16rem, 8rem + 26vw, 34rem); overflow: hidden; }
+.weld-fig img, .weld-fig canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.weld-fig img { object-fit: cover; object-position: 30% 60%; }
+.weld-fig canvas { pointer-events: none; }
+.weld-body { padding-top: clamp(3rem, 2rem + 4vw, 5.5rem); }
+.weld .about p, .weld .principles span { color: #cfc9c4; }
+.weld .principles { border-top-color: #f4f1ee; }
+.weld .principles li { border-bottom-color: #4a3f3a; }
+
 /* past */
 .past { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr); gap: 2rem 4rem; align-items: center; padding-block: 2.75rem 3.25rem; }
 .past p { font-size: 1rem; color: var(--ink-2); }

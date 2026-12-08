@@ -17,8 +17,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/apple_icon_180.png">
 <link rel="preload" href="assets/fonts/opensans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=4">
+<script src="assets/site.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -200,7 +200,12 @@
     </div>
   </section>
 
-  <section class="band" id="about" aria-labelledby="about-title">
+  <section class="weld" id="about" aria-labelledby="about-title">
+    <figure class="weld-fig">
+      <img src="images/welding.jpg" alt="A welder at work in the dark; the sparks of the weld break up into square pixels" width="1366" height="720" loading="lazy">
+      <canvas aria-hidden="true"></canvas>
+    </figure>
+    <div class="band weld-body">
     <div class="wrap about">
       <div class="head">
         <h2 id="about-title">Hand-made engineering, since 2012</h2>
@@ -214,6 +219,7 @@
         <li><b>Your team ends up stronger</b><span>Documentation and training so you can carry on by yourselves.</span></li>
       </ul>
     </div>
+  </div>
   </section>
 
   <section class="rule-top" aria-label="Earlier projects">
