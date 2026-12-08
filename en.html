@@ -17,8 +17,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/apple_icon_180.png">
 <link rel="preload" href="assets/fonts/opensans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=4">
-<script src="assets/site.js?v=4" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=7">
+<script src="assets/site.js?v=7" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -129,7 +129,7 @@
         <div class="head">
           <img class="case-logo" src="images/logos/gierd.svg" alt="Gierd" width="104" height="36">
           <h2 id="gierd-titulo">Gierd · Datahub</h2>
-          <p class="lede">A data integration platform where new integrations are written by AI agents.</p>
+          <p class="lede">A data integration platform where AI agents read each API's documentation and write the new integrations.</p>
           <p><a href="https://www.gierd.com/" target="_blank" rel="noopener">Gierd</a> is a US platform that helps brands and resellers sell on online marketplaces. To do that, it has to bring together order, sales and advertising data from many marketplaces, each with its own API.</p>
           <p>That work used to depend on separate scripts, an orchestrator and a sync tool: many moving parts, and failures that were hard to trace. We designed and built Datahub, a single service that connects the marketplaces, archives every response before any processing, and organises the data for operations and analytics.</p>
         </div>
@@ -168,7 +168,7 @@
             <rect x="800" y="180" width="200" height="60" fill="#fff" stroke="#1e130f" stroke-width="1.5"/>
             <text x="816" y="206">Push to marketplaces</text><text x="816" y="226" font-size="13" font-weight="400" fill="#4d4743">products, prices and stock</text>
             <rect x="270" y="318" width="250" height="72" fill="#00a3b7"/>
-            <text x="286" y="346" fill="#06262c" font-weight="700">AI agents</text><text x="286" y="368" font-size="13" font-weight="400" fill="#06262c">write and review the connectors</text>
+            <text x="286" y="346" fill="#06262c" font-weight="700">AI agents</text><text x="286" y="368" font-size="13" font-weight="400" fill="#06262c">from API docs to connector</text>
             <path d="M395 316V272" stroke="#007382" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
             <rect x="560" y="318" width="250" height="72" fill="#fff" stroke="#00a3b7" stroke-width="2"/>
             <text x="576" y="346" font-weight="700">MCP server</text><text x="576" y="368" font-size="13" font-weight="400" fill="#4d4743">Claude queries and operates it</text>
@@ -180,20 +180,36 @@
           <li class="core"><b>Datahub</b><span>1. Raw archive (S3): every response is stored first</span><span>2. Unified records: one format for every marketplace</span><span>3. Per-marketplace tables: typed data for operations</span></li>
           <li><b>Outputs</b><span>BigQuery, for cross-marketplace analytics</span><span>Push to marketplaces: products, prices and stock</span></li>
         </ol>
-        <div class="dg-mobile dg-ai"><p class="dg-note">Working on Datahub</p><ul><li class="ai"><b>AI agents</b><span>write and review the connectors</span></li> <li class="ai-line"><b>MCP server</b><span>Claude queries and operates it</span></li></ul></div>
+        <div class="dg-mobile dg-ai"><p class="dg-note">Working on Datahub</p><ul><li class="ai"><b>AI agents</b><span>from API docs to connector</span></li> <li class="ai-line"><b>MCP server</b><span>Claude queries and operates it</span></li></ul></div>
         <figcaption>Simplified Datahub architecture. In teal, the parts built and operated with AI.</figcaption>
       </figure>
 
+      <div class="pipe-intro">
+        <h3>From documentation to code, done by AI agents</h3>
+        <p>The hardest part of integration work is understanding each marketplace's API and writing the connector. In Datahub, that work is split between AI agents, each with its own job, like a team: some research the documentation, one writes the code, others test and review it.</p>
+      </div>
+      <figure class="pipe-fig">
+        <ol class="lane pipe">
+          <li class="node"><span class="who">Source</span><span class="t">The marketplace's public API documentation</span></li>
+          <li class="node agent"><span class="who">Research agents</span><span class="t">Crawl the documentation and describe every endpoint</span></li>
+          <li class="node spec"><span class="who">Specification</span><span class="t">Endpoints, auth, pagination and fields, in one file</span></li>
+          <li class="node agent"><span class="who">Coding agent</span><span class="t">Takes the specification and implements the connector and tests</span></li>
+          <li class="node agent"><span class="who">Reviewer agents</span><span class="t">Test and check the rules; if something fails, hand it back to the coder</span></li>
+        </ol>
+        <div class="pipe-loop"><span class="u"></span><span class="t">Fix and review again, until it passes</span></div>
+        <figcaption>How a new integration is created in Datahub. In teal, the work done by AI agents.</figcaption>
+      </figure>
       <div class="agents">
         <div>
-          <h3>Integrations written by AI agents</h3>
-          <p>The hardest part of integration work is repetitive: read each API's documentation, write the connector, test, repeat. In Datahub, that work is done by AI agents that follow the project's architecture rules.</p>
-          <p>It is the same way of working we bring to businesses of any size.</p>
+          <p>The specification is the handoff between agents. The research agents record everything the API does; the coding agent works only from what is written there, never inventing fields. When a marketplace already publishes an OpenAPI specification, it is imported directly, with no AI needed.</p>
+          <p>Nothing reaches the system without passing the reviewers. If a test fails or a rule is broken, the work goes back to the coding agent with what needs fixing, and the cycle repeats until everything passes.</p>
+          <p>It is the same way of working we bring to businesses of any size: AI does the repetitive work, with clear rules and review before it reaches operations.</p>
         </div>
         <ol class="flow-steps">
-          <li><div><b>The API specification is the source</b><span>URLs, pagination and fields come from the marketplace's official documentation, not from guesswork.</span></div></li>
-          <li><div><b>An agent writes the connector</b><span>API client, extractor and tests, always in the same pattern.</span></div></li>
-          <li><div><b>A reviewer agent checks it</b><span>The generator runs code review and the tests automatically.</span></div></li>
+          <li><div><b>Agents read the documentation</b><span>One agent crawls the documentation site and finds the endpoints; another details each one: URL, auth, parameters, pagination and response shape.</span></div></li>
+          <li><div><b>The specification becomes the contract</b><span>Everything is recorded in one file per marketplace, which is the coding agent's input.</span></div></li>
+          <li><div><b>A coding agent implements</b><span>It writes the API client, the extractor and the tests, one endpoint at a time, following the project's patterns.</span></div></li>
+          <li><div><b>Reviewer agents test and send back</b><span>They run the tests and check the architecture rules. If something is not right, they hand it back to the coder, until it passes.</span></div></li>
           <li><div><b>AI operates the system too</b><span>Through the MCP server, Claude checks sync status and triggers re-runs.</span></div></li>
         </ol>
       </div>

@@ -17,8 +17,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/apple_icon_180.png">
 <link rel="preload" href="assets/fonts/opensans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=4">
-<script src="assets/site.js?v=4" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=7">
+<script src="assets/site.js?v=7" defer></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -129,7 +129,7 @@
         <div class="head">
           <img class="case-logo" src="images/logos/gierd.svg" alt="Gierd" width="104" height="36">
           <h2 id="gierd-titulo">Gierd · Datahub</h2>
-          <p class="lede">Uma plataforma de integração de dados em que novas integrações são escritas por agentes de IA.</p>
+          <p class="lede">Uma plataforma de integração de dados em que agentes de IA leem a documentação de cada API e escrevem as novas integrações.</p>
           <p>A <a href="https://www.gierd.com/" target="_blank" rel="noopener">Gierd</a> é uma plataforma americana que ajuda marcas e revendedores a vender em marketplaces online. Para isso, ela precisa reunir dados de pedidos, vendas e anúncios de vários marketplaces, cada um com a sua própria API.</p>
           <p>Antes, esse trabalho dependia de scripts, um orquestrador e uma ferramenta de sincronização separados: muitas peças, e falhas difíceis de rastrear. Projetamos e construímos o Datahub, um único serviço que conecta os marketplaces, arquiva cada resposta antes de qualquer processamento e organiza os dados para a operação e para análise.</p>
         </div>
@@ -168,7 +168,7 @@
             <rect x="800" y="180" width="200" height="60" fill="#fff" stroke="#1e130f" stroke-width="1.5"/>
             <text x="816" y="206">Envio aos marketplaces</text><text x="816" y="226" font-size="13" font-weight="400" fill="#4d4743">produtos, preços e estoque</text>
             <rect x="270" y="318" width="250" height="72" fill="#00a3b7"/>
-            <text x="286" y="346" fill="#06262c" font-weight="700">Agentes de IA</text><text x="286" y="368" font-size="13" font-weight="400" fill="#06262c">escrevem e revisam os conectores</text>
+            <text x="286" y="346" fill="#06262c" font-weight="700">Agentes de IA</text><text x="286" y="368" font-size="13" font-weight="400" fill="#06262c">da documentação ao conector</text>
             <path d="M395 316V272" stroke="#007382" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
             <rect x="560" y="318" width="250" height="72" fill="#fff" stroke="#00a3b7" stroke-width="2"/>
             <text x="576" y="346" font-weight="700">Servidor MCP</text><text x="576" y="368" font-size="13" font-weight="400" fill="#4d4743">o Claude consulta e opera o sistema</text>
@@ -180,20 +180,36 @@
           <li class="core"><b>Datahub</b><span>1. Arquivo bruto (S3): cada resposta é gravada antes de tudo</span><span>2. Registros unificados: um formato para todos os marketplaces</span><span>3. Tabelas por marketplace: dados tipados para a operação</span></li>
           <li><b>Saídas</b><span>BigQuery, para análises entre marketplaces</span><span>Envio aos marketplaces: produtos, preços e estoque</span></li>
         </ol>
-        <div class="dg-mobile dg-ai"><p class="dg-note">Atuam sobre o Datahub</p><ul><li class="ai"><b>Agentes de IA</b><span>escrevem e revisam os conectores</span></li> <li class="ai-line"><b>Servidor MCP</b><span>o Claude consulta e opera o sistema</span></li></ul></div>
+        <div class="dg-mobile dg-ai"><p class="dg-note">Atuam sobre o Datahub</p><ul><li class="ai"><b>Agentes de IA</b><span>da documentação ao conector</span></li> <li class="ai-line"><b>Servidor MCP</b><span>o Claude consulta e opera o sistema</span></li></ul></div>
         <figcaption>Arquitetura simplificada do Datahub. Em teal, as partes feitas e operadas com IA.</figcaption>
       </figure>
 
+      <div class="pipe-intro">
+        <h3>Da documentação ao código, feito por agentes de IA</h3>
+        <p>A parte mais trabalhosa de uma integração é entender a API de cada marketplace e escrever o conector. No Datahub, esse trabalho é dividido entre agentes de IA, cada um com a sua função, como numa equipe: uns pesquisam a documentação, um programa, outro testa e revisa.</p>
+      </div>
+      <figure class="pipe-fig">
+        <ol class="lane pipe">
+          <li class="node"><span class="who">Fonte</span><span class="t">Documentação pública da API do marketplace</span></li>
+          <li class="node agent"><span class="who">Agentes de pesquisa</span><span class="t">Navegam a documentação e descrevem cada endpoint</span></li>
+          <li class="node spec"><span class="who">Especificação</span><span class="t">Endpoints, autenticação, paginação e campos, num só arquivo</span></li>
+          <li class="node agent"><span class="who">Agente programador</span><span class="t">Recebe a especificação e implementa o conector e os testes</span></li>
+          <li class="node agent"><span class="who">Agentes revisores</span><span class="t">Testam e conferem as regras; se algo falhar, devolvem ao programador</span></li>
+        </ol>
+        <div class="pipe-loop"><span class="u"></span><span class="t">Correção e nova revisão, até passar</span></div>
+        <figcaption>Como uma nova integração é criada no Datahub. Em teal, o trabalho feito por agentes de IA.</figcaption>
+      </figure>
       <div class="agents">
         <div>
-          <h3>Integrações escritas por agentes de IA</h3>
-          <p>A parte mais trabalhosa de uma integração é repetitiva: ler a documentação de cada API, escrever o conector, testar, repetir. No Datahub, esse trabalho é feito por agentes de IA que seguem as regras de arquitetura do projeto.</p>
-          <p>É o mesmo jeito de trabalhar que levamos para empresas de qualquer tamanho.</p>
+          <p>A especificação é a passagem de bastão entre os agentes. Os agentes de pesquisa registram nela tudo o que a API faz; o agente programador só trabalha com o que está escrito ali, sem inventar campos. Quando o marketplace já publica uma especificação no padrão OpenAPI, ela é importada direto, sem precisar de IA.</p>
+          <p>Nada entra no sistema sem passar pelos revisores. Se um teste falha ou uma regra não é seguida, o trabalho volta para o agente programador com o que precisa ser corrigido, e o ciclo se repete até tudo passar.</p>
+          <p>É o mesmo jeito de trabalhar que levamos para empresas de qualquer tamanho: a IA faz o trabalho repetitivo, com regras claras e revisão antes de chegar à operação.</p>
         </div>
         <ol class="flow-steps">
-          <li><div><b>A especificação da API é a fonte</b><span>Endereços, paginação e campos vêm da documentação oficial do marketplace, não de suposições.</span></div></li>
-          <li><div><b>Um agente escreve o conector</b><span>Cliente da API, extrator e testes, sempre no mesmo padrão.</span></div></li>
-          <li><div><b>Um agente revisor confere</b><span>O gerador roda a revisão de código e os testes automaticamente.</span></div></li>
+          <li><div><b>Agentes leem a documentação</b><span>Um agente percorre o site de documentação e encontra os endpoints; outro detalha cada um: endereço, autenticação, parâmetros, paginação e formato da resposta.</span></div></li>
+          <li><div><b>A especificação vira o contrato</b><span>Tudo fica registrado num arquivo por marketplace, que é a entrada do agente programador.</span></div></li>
+          <li><div><b>Um agente programador implementa</b><span>Escreve o cliente da API, o extrator e os testes, um endpoint de cada vez, seguindo os padrões do projeto.</span></div></li>
+          <li><div><b>Agentes revisores testam e devolvem</b><span>Rodam os testes e conferem as regras de arquitetura. Se algo não estiver bom, devolvem ao programador, até passar.</span></div></li>
           <li><div><b>A IA também opera o sistema</b><span>Pelo servidor MCP, o Claude consulta o estado das sincronizações e dispara reprocessamentos.</span></div></li>
         </ol>
       </div>
