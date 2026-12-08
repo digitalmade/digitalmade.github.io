@@ -1,7 +1,73 @@
-/* Digitalmade — process map switch, routing traces, weld */
+/* Digitalmade — reveals, tilt, process map switch, routing traces, weld */
 (function () {
   "use strict";
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* scroll reveals: text is plotted in (left-to-right wipe), lists build item by
+     item, figures rise from the drafting table in 3D. Nothing already on screen
+     is hidden, and nothing is hidden without JS or with reduced motion. */
+  (function reveals() {
+    if (reduce || !window.IntersectionObserver) return;
+    var TEXT = ".band .head > *, .case-intro .head > *, .pipe-intro > *, .agents > div > *, .about .head > *, .past > p, .answer, .weld-body .head > *";
+    var LIST = ".questions > li, .stage, .meta > div, .flow-steps > li, .principles > li, .channels > li, .logos > li";
+    var FIG = ".diagram, .pipe-fig, .weld-fig";
+    var vh = window.innerHeight, items = [];
+    function tag(sel, kind) {
+      document.querySelectorAll(sel).forEach(function (el) {
+        if (el.dataset.rv || el.getBoundingClientRect().top < vh * 0.92) return;
+        el.dataset.rv = kind; items.push(el);
+      });
+    }
+    tag(FIG, "fig"); tag(LIST, "item"); tag(TEXT, "text");
+    // stagger siblings that enter together, capped
+    items.forEach(function (el) {
+      if (el.dataset.rv !== "item" && el.dataset.rv !== "text") return;
+      var i = 0, p = el.previousElementSibling;
+      while (p && i < 6) { if (p.dataset.rv) i++; p = p.previousElementSibling; }
+      el.style.transitionDelay = (i * 80) + "ms";
+    });
+    // Clipped elements report no visible area, so watch each one's container
+    // (figures are only transformed, so they watch themselves).
+    function show(el) {
+      el.classList.add("rv-in");
+      // once settled, drop the reveal state so hover tilt and layout are untouched
+      setTimeout(function () { el.classList.remove("rv", "rv-in"); el.style.transitionDelay = ""; }, 1800);
+    }
+    var groups = new Map();
+    items.forEach(function (el) {
+      el.classList.add("rv");
+      var key = el.dataset.rv === "fig" ? el : el.parentElement;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(el);
+    });
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        (groups.get(e.target) || []).forEach(show);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0 });
+    groups.forEach(function (_, key) { io.observe(key); });
+  })();
+
+  /* pointer tilt: drawn figures lean slightly toward the pointer (desktop only) */
+  (function tilt() {
+    if (reduce || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    document.querySelectorAll(".map, .diagram, .pipe-fig").forEach(function (el) {
+      var raf = 0;
+      el.addEventListener("pointermove", function (e) {
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(function () {
+          var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+          el.style.setProperty("--ry", (x * 3).toFixed(2) + "deg");
+          el.style.setProperty("--rx", (-y * 3).toFixed(2) + "deg");
+        });
+      });
+      el.addEventListener("pointerleave", function () {
+        cancelAnimationFrame(raf); el.style.setProperty("--ry", "0deg"); el.style.setProperty("--rx", "0deg");
+      });
+    });
+  })();
 
   /* routing traces and small UML figures, plotted on the drafting grid around the content */
   (function traces() {

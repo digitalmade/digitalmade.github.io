@@ -283,3 +283,20 @@ p { margin: 0; max-width: 64ch; text-wrap: pretty; }
   .diagram svg { display: none; }
   .dg-mobile { display: block; }
 }
+
+/* scroll reveals (classes added by site.js only for content below the fold) */
+.rv { transition-property: clip-path, opacity, transform; transition-duration: 0.9s; transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+.rv[data-rv="text"], .rv[data-rv="item"] { clip-path: inset(-0.4em 100% -0.4em -0.4em); }
+.rv[data-rv="item"] { opacity: 0; }
+.rv[data-rv="text"].rv-in, .rv[data-rv="item"].rv-in { clip-path: inset(-0.4em -0.4em -0.4em -0.4em); opacity: 1; }
+.rv[data-rv="fig"] { opacity: 0; transform: perspective(1600px) rotateX(16deg) translateY(2.5rem) scale(0.97); transform-origin: 50% 100%; transition-duration: 1.2s; }
+.rv[data-rv="fig"].rv-in { opacity: 1; transform: perspective(1600px) rotateX(0deg) translateY(0) scale(1); }
+
+/* pointer tilt (set by site.js on fine pointers) */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .map, .diagram, .pipe-fig {
+    transform: perspective(1600px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
