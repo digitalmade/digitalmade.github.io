@@ -250,7 +250,7 @@ h3.spec {
   display: inline-block;
   width: 24px;
   height: 24px;
-  background: url("https://dmecomproduction.s3.amazonaws.com/437982/dm_front/images/images/000/000/080/original/seperator.png?1457719300");
+  background: url("../../../images/seperator.png");
   vertical-align: text-top; }
 
 /* ==================================================
@@ -528,7 +528,7 @@ nav#menu #menu-nav li a:hover {
   display: none; }
 
 .menu-nav {
-  background: url("https://dmecomproduction.s3.amazonaws.com/437982/dm_front/images/images/000/000/070/original/menu-mobile.png?1457719298");
+  background: url("../../../images/menu-mobile.png");
   width: 16px;
   height: 16px;
   display: block;
@@ -1479,8 +1479,8 @@ footer .credits {
 
 .page-alternate {
   background: #FFFFFF;
-  background-image: url("https://dmecomproduction.s3.amazonaws.com/437982/dm_front/images/images/000/000/082/original/square_bg.png?1457719300"); }
+  background-image: url("../../../images/square_bg.png"); }
 
 .page {
   background: #F5F6F6;
-  background-image: url("https://dmecomproduction.s3.amazonaws.com/437982/dm_front/images/images/000/000/082/original/square_bg.png?1457719300"); }
+  background-image: url("../../../images/square_bg.png"); }

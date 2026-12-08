@@ -1,0 +1,7 @@
+copy all files from subfolder to current folder
+
+ find . -type f -exec mv -i -- {} . \;
+
+rename all files without ?23423
+
+rename 's/\?\d+$//' -- *

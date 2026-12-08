@@ -1,0 +1,83 @@
+<div class="top-header d-none d-sm-block">
+    <div class="container">
+        <div class="pull-left">
+            <div class="header-item">
+                <i class="fa fa-envelope"></i>{{ text_blocks.find['contatodigitalmadecombr'].body }}</div>
+            <div class="header-item">
+                <i class="fa fa-phone"></i>{{ text_blocks.find['55_11_32309290'].body }}</div>
+        </div>
+        <div class="pull-right">
+            <ul class="brands brands-inline brands-tn brands-circle main">
+                <li>
+                    <a href="#">
+                        <i class="fa fa-twitter"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa fa-facebook"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa fa-google-plus"></i>
+                    </a>
+                </li>
+            </ul>
+            <div class="header-item">
+                {% for language in language_links %}
+
+                {{ language }}
+
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+<header>
+    <div class="sticky-wrapper">
+      <div class="navbar navbar-expand-lg navbar-light fixed-top bg-light navbar-digital px-4">
+        <div class="container">
+            <a class="menu-nav" href="#menu-nav" id="mobile-nav"></a>
+            <div id="logo">
+                <a href="#home-slider" id="goUp" title="DigitalMade | Web  Design">
+                 
+                    <img src="{{ theme.images.find['logo-2017.png'].url }}">
+                </a>
+            </div>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            
+       
+            <nav class="collapse navbar-collapse" id="menu">
+                <ul id="menu-nav" class="nav ml-auto">
+					
+                    <li class="nav-item current d-none d-xl-inline-block">
+                        <a class="nav-link" href="#home-slider" data-turbolinks="false">{{ text_blocks.find['home'].body }}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services" data-turbolinks="false">{{ text_blocks.find['services'].body }}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#work" data-turbolinks="false">{{ text_blocks.find['our_work'].body }}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-turbolinks="false">{{ text_blocks.find['about_us'].body }}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-turbolinks="false">{{ text_blocks.find['contact'].body }}</a>
+                    </li>
+                    
+                   <!-- <li class="nav-item">
+                        <a class="nav-link" href="/blogs/principal">{{ text_blocks.find['blog'].body }}</a>
+                    </li> -->
+                    <li>
+
+                    </li>
+                    <li>
+                </ul>
+            </nav>
+        </div>
+    </div></div>
+</header>
