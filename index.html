@@ -1,805 +1,259 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
-<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'>
-<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"1aa3190a5b","applicationID":"13506978","transactionName":"ewxbRxNWWwhcFB0CQEsXWl4ESxgMVgtXTlxWB1BL","queueTime":0,"applicationTime":1079,"agent":""}</script>
-<script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"1aa3190a5b",applicationID:"13506978"};;(()=>{"use strict";var e,t,n={8768:(e,t,n)=>{n.d(t,{T:()=>r,p:()=>i});const r=/(iPad|iPhone|iPod)/g.test(navigator.userAgent),i=r&&Boolean("undefined"==typeof SharedWorker)},2919:(e,t,n)=>{n.d(t,{P_:()=>h,Mt:()=>p,C5:()=>c,DL:()=>w,OP:()=>N,lF:()=>C,Yu:()=>A,Dg:()=>v,CX:()=>u,GE:()=>y,sU:()=>I});var r={};n.r(r),n.d(r,{agent:()=>x,match:()=>k,version:()=>_});var i=n(6797),o=n(4286);const a={beacon:i.ce.beacon,errorBeacon:i.ce.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0},s={};function c(e){if(!e)throw new Error("All info objects require an agent identifier!");if(!s[e])throw new Error("Info for ".concat(e," was never set"));return s[e]}function u(e,t){if(!e)throw new Error("All info objects require an agent identifier!");s[e]=new o.I(t,a),(0,i.Qy)(e,s[e],"info")}var d=n(2797),f=n(2374);const l={allow_bfcache:!0,privacy:{cookies_enabled:!0},ajax:{deny_list:void 0,enabled:!0,harvestTimeSeconds:10},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},session:{domain:void 0,expiresMs:d.oD,inactiveMs:d.Hb},ssl:void 0,obfuscate:void 0,jserrors:{enabled:!0,harvestTimeSeconds:10},metrics:{enabled:!0},page_action:{enabled:!0,harvestTimeSeconds:30},page_view_event:{enabled:!0},page_view_timing:{enabled:!0,harvestTimeSeconds:30,long_task:!1},session_trace:{enabled:!0,harvestTimeSeconds:10},spa:{enabled:!0,harvestTimeSeconds:10}},g={};function h(e){if(!e)throw new Error("All configuration objects require an agent identifier!");if(!g[e])throw new Error("Configuration for ".concat(e," was never set"));return g[e]}function v(e,t){if(!e)throw new Error("All configuration objects require an agent identifier!");g[e]=new o.I(t,l),(0,i.Qy)(e,g[e],"config")}function p(e,t){if(!e)throw new Error("All configuration objects require an agent identifier!");var n=h(e);if(n){for(var r=t.split("."),i=0;i<r.length-1;i++)if("object"!=typeof(n=n[r[i]]))return;n=n[r[r.length-1]]}return n}const m={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0},b={};function w(e){if(!e)throw new Error("All loader-config objects require an agent identifier!");if(!b[e])throw new Error("LoaderConfig for ".concat(e," was never set"));return b[e]}function y(e,t){if(!e)throw new Error("All loader-config objects require an agent identifier!");b[e]=new o.I(t,m),(0,i.Qy)(e,b[e],"loader_config")}const A=(0,i.mF)().o;var x=null,_=null;const j=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var D=navigator.userAgent,E=D.match(j);E&&-1===D.indexOf("Chrome")&&-1===D.indexOf("Chromium")&&(x="Safari",_=E[1])}function k(e,t){if(!x)return!1;if(e!==x)return!1;if(!t)return!0;if(!_)return!1;for(var n=_.split("."),r=t.split("."),i=0;i<r.length;i++)if(r[i]!==n[i])return!1;return!0}var S=n(1651);const T={buildEnv:S.Re,bytesSent:{},queryBytesSent:{},customTransaction:void 0,disabled:!1,distMethod:S.gF,isolatedBacklog:!1,loaderType:void 0,maxBytes:3e4,offset:Math.floor(f._A?.performance?.timeOrigin||f._A?.performance?.timing?.navigationStart||Date.now()),onerror:void 0,origin:""+f._A.location,ptid:void 0,releaseIds:{},session:void 0,xhrWrappable:"function"==typeof f._A.XMLHttpRequest?.prototype?.addEventListener,userAgent:r,version:S.q4},P={};function N(e){if(!e)throw new Error("All runtime objects require an agent identifier!");if(!P[e])throw new Error("Runtime for ".concat(e," was never set"));return P[e]}function I(e,t){if(!e)throw new Error("All runtime objects require an agent identifier!");P[e]=new o.I(t,T),(0,i.Qy)(e,P[e],"runtime")}function C(e){return function(e){try{const t=c(e);return!!t.licenseKey&&!!t.errorBeacon&&!!t.applicationID}catch(e){return!1}}(e)}},4286:(e,t,n)=>{n.d(t,{I:()=>o});var r=n(909),i=n(8610);class o{constructor(e,t){Object.assign(this,function(e,t){const n={};try{return e&&"object"==typeof e?t&&"object"==typeof t?(Object.assign(n,t),Object.entries(e).forEach((e=>{let[o,a]=e;if(!Object.keys(t).includes(o))return;const s=(0,r.q)(o);s.length&&a&&"object"==typeof a&&s.forEach((e=>{e in a&&((0,i.Z)('"'.concat(e,'" is a protected attribute and can not be changed in feature ').concat(o,".  It will have no effect.")),delete a[e])})),n[o]=a})),n):(0,i.Z)("Setting a Configurable requires a model to set its initial properties"):(0,i.Z)("New setting a Configurable requires an object as input")}catch(e){(0,i.Z)("An error occured while setting a Configurable",e)}}(e,t))}}},1651:(e,t,n)=>{n.d(t,{Re:()=>i,gF:()=>o,q4:()=>r});const r="1.232.0",i="PROD",o="CDN"},9557:(e,t,n)=>{n.d(t,{w:()=>o});var r=n(8610);const i={agentIdentifier:"",ee:void 0};class o{constructor(e){try{if("object"!=typeof e)return(0,r.Z)("shared context requires an object as input");this.sharedContext={},Object.assign(this.sharedContext,i),Object.entries(e).forEach((e=>{let[t,n]=e;Object.keys(i).includes(t)&&(this.sharedContext[t]=n)}))}catch(e){(0,r.Z)("An error occured while setting SharedContext",e)}}}},4329:(e,t,n)=>{n.d(t,{L:()=>d,R:()=>c});var r=n(3752),i=n(7022),o=n(4045),a=n(2325);const s={};function c(e,t){const n={staged:!1,priority:a.p[t]||0};u(e),s[e].get(t)||s[e].set(t,n)}function u(e){e&&(s[e]||(s[e]=new Map))}function d(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"",t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"feature";if(u(e),!e||!s[e].get(t))return a(t);s[e].get(t).staged=!0;const n=Array.from(s[e]);function a(t){const n=e?r.ee.get(e):r.ee,a=o.X.handlers;if(n.backlog&&a){var s=n.backlog[t],c=a[t];if(c){for(var u=0;s&&u<s.length;++u)f(s[u],c);(0,i.D)(c,(function(e,t){(0,i.D)(t,(function(t,n){n[0].on(e,n[1])}))}))}delete a[t],n.backlog[t]=null,n.emit("drain-"+t,[])}}n.every((e=>{let[t,n]=e;return n.staged}))&&(n.sort(((e,t)=>e[1].priority-t[1].priority)),n.forEach((e=>{let[t]=e;a(t)})))}function f(e,t){var n=e[1];(0,i.D)(t[n],(function(t,n){var r=e[0];if(n[0]===r){var i=n[1],o=e[3],a=e[2];i.apply(o,a)}}))}},3752:(e,t,n)=>{n.d(t,{ee:()=>u});var r=n(6797),i=n(3916),o=n(7022),a=n(2919),s="nr@context";let c=(0,r.fP)();var u;function d(){}function f(){return new d}function l(){u.aborted=!0,u.backlog={}}c.ee?u=c.ee:(u=function e(t,n){var r={},c={},g={},h=!1;try{h=16===n.length&&(0,a.OP)(n).isolatedBacklog}catch(e){}var v={on:b,addEventListener:b,removeEventListener:w,emit:m,get:A,listeners:y,context:p,buffer:x,abort:l,aborted:!1,isBuffering:_,debugId:n,backlog:h?{}:t&&"object"==typeof t.backlog?t.backlog:{}};return v;function p(e){return e&&e instanceof d?e:e?(0,i.X)(e,s,f):f()}function m(e,n,r,i,o){if(!1!==o&&(o=!0),!u.aborted||i){t&&o&&t.emit(e,n,r);for(var a=p(r),s=y(e),d=s.length,f=0;f<d;f++)s[f].apply(a,n);var l=j()[c[e]];return l&&l.push([v,e,n,a]),a}}function b(e,t){r[e]=y(e).concat(t)}function w(e,t){var n=r[e];if(n)for(var i=0;i<n.length;i++)n[i]===t&&n.splice(i,1)}function y(e){return r[e]||[]}function A(t){return g[t]=g[t]||e(v,t)}function x(e,t){var n=j();v.aborted||(0,o.D)(e,(function(e,r){t=t||"feature",c[r]=t,t in n||(n[t]=[])}))}function _(e){return!!j()[c[e]]}function j(){return v.backlog}}(void 0,"globalEE"),c.ee=u)},9252:(e,t,n)=>{n.d(t,{E:()=>r,p:()=>i});var r=n(3752).ee.get("handle");function i(e,t,n,i,o){o?(o.buffer([e],i),o.emit(e,t,n)):(r.buffer([e],i),r.emit(e,t,n))}},4045:(e,t,n)=>{n.d(t,{X:()=>o});var r=n(9252);o.on=a;var i=o.handlers={};function o(e,t,n,o){a(o||r.E,i,e,t,n)}function a(e,t,n,i,o){o||(o="feature"),e||(e=r.E);var a=t[o]=t[o]||{};(a[n]=a[n]||[]).push([e,i])}},8544:(e,t,n)=>{n.d(t,{bP:()=>s,iz:()=>c,m$:()=>a});var r=n(2374);let i=!1,o=!1;try{const e={get passive(){return i=!0,!1},get signal(){return o=!0,!1}};r._A.addEventListener("test",null,e),r._A.removeEventListener("test",null,e)}catch(e){}function a(e,t){return i||o?{capture:!!e,passive:i,signal:t}:!!e}function s(e,t){let n=arguments.length>2&&void 0!==arguments[2]&&arguments[2],r=arguments.length>3?arguments[3]:void 0;window.addEventListener(e,t,a(n,r))}function c(e,t){let n=arguments.length>2&&void 0!==arguments[2]&&arguments[2],r=arguments.length>3?arguments[3]:void 0;document.addEventListener(e,t,a(n,r))}},5526:(e,t,n)=>{n.d(t,{Rl:()=>a,ky:()=>s});var r=n(2374);const i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx";function o(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=r._A?.crypto||r._A?.msCrypto;let t,n=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(31))),i.split("").map((e=>"x"===e?o(t,++n).toString(16):"y"===e?(3&o()|8).toString(16):e)).join("")}function s(e){const t=r._A?.crypto||r._A?.msCrypto;let n,i=0;t&&t.getRandomValues&&(n=t.getRandomValues(new Uint8Array(31)));const a=[];for(var s=0;s<e;s++)a.push(o(n,++i).toString(16));return a.join("")}},2797:(e,t,n)=>{n.d(t,{Bq:()=>r,Hb:()=>o,oD:()=>i});const r="NRBA",i=144e5,o=18e5},2053:(e,t,n)=>{function r(){return Math.round(performance.now())}n.d(t,{z:()=>r})},8610:(e,t,n)=>{function r(e,t){"function"==typeof console.warn&&(console.warn("New Relic: ".concat(e)),t&&console.warn(t))}n.d(t,{Z:()=>r})},3916:(e,t,n)=>{n.d(t,{X:()=>i});var r=Object.prototype.hasOwnProperty;function i(e,t,n){if(r.call(e,t))return e[t];var i=n();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},2374:(e,t,n)=>{n.d(t,{_A:()=>o,il:()=>r,v6:()=>i});const r=Boolean("undefined"!=typeof window&&window.document),i=Boolean("undefined"!=typeof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator);let o=(()=>{if(r)return window;if(i){if("undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope)return globalThis;if(self instanceof WorkerGlobalScope)return self}throw new Error('New Relic browser agent shutting down due to error: Unable to locate global scope. This is possibly due to code redefining browser global variables like "self" and "window".')})()},7022:(e,t,n)=>{n.d(t,{D:()=>r});const r=(e,t)=>Object.entries(e||{}).map((e=>{let[n,r]=e;return t(n,r)}))},2438:(e,t,n)=>{n.d(t,{P:()=>o});var r=n(3752);const i=()=>{const e=new WeakSet;return(t,n)=>{if("object"==typeof n&&null!==n){if(e.has(n))return;e.add(n)}return n}};function o(e){try{return JSON.stringify(e,i())}catch(e){try{r.ee.emit("internal-error",[e])}catch(e){}}}},2650:(e,t,n)=>{n.d(t,{K:()=>a,b:()=>o});var r=n(8544);function i(){return"undefined"==typeof document||"complete"===document.readyState}function o(e,t){if(i())return e();(0,r.bP)("load",e,t)}function a(e){if(i())return e();(0,r.iz)("DOMContentLoaded",e)}},6797:(e,t,n)=>{n.d(t,{EZ:()=>u,Qy:()=>c,ce:()=>o,fP:()=>a,gG:()=>d,mF:()=>s});var r=n(2053),i=n(2374);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function a(){return i._A.NREUM||(i._A.NREUM={}),void 0===i._A.newrelic&&(i._A.newrelic=i._A.NREUM),i._A.NREUM}function s(){let e=a();return e.o||(e.o={ST:i._A.setTimeout,SI:i._A.setImmediate,CT:i._A.clearTimeout,XHR:i._A.XMLHttpRequest,REQ:i._A.Request,EV:i._A.Event,PR:i._A.Promise,MO:i._A.MutationObserver,FETCH:i._A.fetch}),e}function c(e,t,n){let i=a();const o=i.initializedAgents||{},s=o[e]||{};return Object.keys(s).length||(s.initializedAt={ms:(0,r.z)(),date:new Date}),i.initializedAgents={...o,[e]:{...s,[n]:t}},i}function u(e,t){a()[e]=t}function d(){return function(){let e=a();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=a();const t=e.init||{};e.init={...t}}(),s(),function(){let e=a();const t=e.loader_config||{};e.loader_config={...t}}(),a()}},6998:(e,t,n)=>{n.d(t,{N:()=>i});var r=n(8544);function i(e){let t=arguments.length>1&&void 0!==arguments[1]&&arguments[1],n=arguments.length>2?arguments[2]:void 0,i=arguments.length>3?arguments[3]:void 0;return void(0,r.iz)("visibilitychange",(function(){if(t)return void("hidden"==document.visibilityState&&e());e(document.visibilityState)}),n,i)}},6034:(e,t,n)=>{n.d(t,{gF:()=>o,mY:()=>i,t9:()=>r,vz:()=>s,xS:()=>a});const r=n(2325).D.metrics,i="sm",o="cm",a="storeSupportabilityMetrics",s="storeEventMetrics"},2484:(e,t,n)=>{n.d(t,{Dz:()=>i,OJ:()=>a,qw:()=>o,t9:()=>r});const r=n(2325).D.pageViewEvent,i="firstbyte",o="domcontent",a="windowload"},6382:(e,t,n)=>{n.d(t,{t:()=>r});const r=n(2325).D.pageViewTiming},1509:(e,t,n)=>{n.d(t,{W:()=>s});var r=n(2919),i=n(3752),o=n(2384),a=n(6797);class s{constructor(e,t,n){this.agentIdentifier=e,this.aggregator=t,this.ee=i.ee.get(e,(0,r.OP)(this.agentIdentifier).isolatedBacklog),this.featureName=n,this.blocked=!1,this.checkConfiguration()}checkConfiguration(){if(!(0,r.lF)(this.agentIdentifier)){let e={...(0,a.gG)().info?.jsAttributes};try{e={...e,...(0,r.C5)(this.agentIdentifier)?.jsAttributes}}catch(e){}(0,o.j)(this.agentIdentifier,{...(0,a.gG)(),info:{...(0,a.gG)().info,jsAttributes:e}})}}}},2384:(e,t,n)=>{n.d(t,{j:()=>b});var r=n(2325),i=n(2919),o=n(9252),a=n(3752),s=n(2053),c=n(4329),u=n(2650),d=n(2374),f=n(8610),l=n(6034),g=n(6797);function h(){const e=(0,g.gG)();["setErrorHandler","finished","addToTrace","inlineHit","addRelease","addPageAction","setCurrentRouteName","setPageViewName","setCustomAttribute","interaction","noticeError","setUserId"].forEach((t=>{e[t]=function(){for(var n=arguments.length,r=new Array(n),i=0;i<n;i++)r[i]=arguments[i];return function(t){for(var n=arguments.length,r=new Array(n>1?n-1:0),i=1;i<n;i++)r[i-1]=arguments[i];let o=[];return Object.values(e.initializedAgents).forEach((e=>{e.exposed&&e.api[t]&&o.push(e.api[t](...r))})),o.length>1?o:o[0]}(t,...r)}}))}var v=n(7022);const p={stn:[r.D.sessionTrace],err:[r.D.jserrors,r.D.metrics],ins:[r.D.pageAction],spa:[r.D.spa]};const m={};function b(e){let t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},b=arguments.length>2?arguments[2]:void 0,w=arguments.length>3?arguments[3]:void 0,{init:y,info:A,loader_config:x,runtime:_={loaderType:b},exposed:j=!0}=t;const D=(0,g.gG)();A||(y=D.init,A=D.info,x=D.loader_config),A.jsAttributes??={},d.v6&&(A.jsAttributes.isWorker=!0),(0,i.CX)(e,A),(0,i.Dg)(e,y||{}),(0,i.GE)(e,x||{}),(0,i.sU)(e,_),h();const E=function(e,t){t||(0,c.R)(e,"api");const g={};var h=a.ee.get(e),v=h.get("tracer"),p="api-",m=p+"ixn-";function b(t,n,r,o){const a=(0,i.C5)(e);return null===n?delete a.jsAttributes[t]:(0,i.CX)(e,{...a,jsAttributes:{...a.jsAttributes,[t]:n}}),A(p,r,!0,o||null===n?"session":void 0)(t,n)}function w(){}["setErrorHandler","finished","addToTrace","inlineHit","addRelease"].forEach((e=>g[e]=A(p,e,!0,"api"))),g.addPageAction=A(p,"addPageAction",!0,r.D.pageAction),g.setCurrentRouteName=A(p,"routeName",!0,r.D.spa),g.setPageViewName=function(t,n){if("string"==typeof t)return"/"!==t.charAt(0)&&(t="/"+t),(0,i.OP)(e).customTransaction=(n||"http://custom.transaction")+t,A(p,"setPageViewName",!0)()},g.setCustomAttribute=function(e,t){let n=arguments.length>2&&void 0!==arguments[2]&&arguments[2];if("string"==typeof e){if(["string","number"].includes(typeof t)||null===t)return b(e,t,"setCustomAttribute",n);(0,f.Z)("Failed to execute setCustomAttribute.\nNon-null value must be a string or number type, but a type of <".concat(typeof t,"> was provided."))}else(0,f.Z)("Failed to execute setCustomAttribute.\nName must be a string type, but a type of <".concat(typeof e,"> was provided."))},g.setUserId=function(e){if("string"==typeof e||null===e)return b("enduser.id",e,"setUserId",!0);(0,f.Z)("Failed to execute setUserId.\nNon-null value must be a string type, but a type of <".concat(typeof e,"> was provided."))},g.interaction=function(){return(new w).get()};var y=w.prototype={createTracer:function(e,t){var n={},i=this,a="function"==typeof t;return(0,o.p)(m+"tracer",[(0,s.z)(),e,n],i,r.D.spa,h),function(){if(v.emit((a?"":"no-")+"fn-start",[(0,s.z)(),i,a],n),a)try{return t.apply(this,arguments)}catch(e){throw v.emit("fn-err",[arguments,this,"string"==typeof e?new Error(e):e],n),e}finally{v.emit("fn-end",[(0,s.z)()],n)}}}};function A(e,t,n,i){return function(){return(0,o.p)(l.xS,["API/"+t+"/called"],void 0,r.D.metrics,h),i&&(0,o.p)(e+t,[(0,s.z)(),...arguments],n?null:this,i,h),n?void 0:this}}function x(){n.e(439).then(n.bind(n,5692)).then((t=>{let{setAPI:n}=t;n(e),(0,c.L)(e,"api")})).catch((()=>(0,f.Z)("Downloading runtime APIs failed...")))}return["actionText","setName","setAttribute","save","ignore","onEnd","getContext","end","get"].forEach((e=>{y[e]=A(m,e,void 0,r.D.spa)})),g.noticeError=function(e,t){"string"==typeof e&&(e=new Error(e)),(0,o.p)(l.xS,["API/noticeError/called"],void 0,r.D.metrics,h),(0,o.p)("err",[e,(0,s.z)(),!1,t],void 0,r.D.jserrors,h)},d.v6?x():(0,u.b)((()=>x()),!0),g}(e,w);return(0,g.Qy)(e,E,"api"),(0,g.Qy)(e,j,"exposed"),(0,g.EZ)("activatedFeatures",m),(0,g.EZ)("setToken",(t=>function(e,t){var n=a.ee.get(t);e&&"object"==typeof e&&((0,v.D)(e,(function(e,t){if(!t)return(p[e]||[]).forEach((t=>{(0,o.p)("block-"+e,[],void 0,t,n)}));m[e]||((0,o.p)("feat-"+e,[],void 0,p[e],n),m[e]=!0)})),(0,c.L)(t,r.D.pageViewEvent))}(t,e))),E}},909:(e,t,n)=>{n.d(t,{Z:()=>i,q:()=>o});var r=n(2325);function i(e){switch(e){case r.D.ajax:return[r.D.jserrors];case r.D.sessionTrace:return[r.D.ajax,r.D.pageViewEvent];case r.D.pageViewTiming:return[r.D.pageViewEvent];default:return[]}}function o(e){return e===r.D.jserrors?[]:["auto"]}},2325:(e,t,n)=>{n.d(t,{D:()=>r,p:()=>i});const r={ajax:"ajax",jserrors:"jserrors",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionTrace:"session_trace",spa:"spa"},i={[r.pageViewEvent]:1,[r.pageViewTiming]:2,[r.metrics]:3,[r.jserrors]:4,[r.ajax]:5,[r.sessionTrace]:6,[r.pageAction]:7,[r.spa]:8}}},r={};function i(e){var t=r[e];if(void 0!==t)return t.exports;var o=r[e]={exports:{}};return n[e](o,o.exports,i),o.exports}i.m=n,i.n=e=>{var t=e&&e.__esModule?()=>e.default:()=>e;return i.d(t,{a:t}),t},i.d=(e,t)=>{for(var n in t)i.o(t,n)&&!i.o(e,n)&&Object.defineProperty(e,n,{enumerable:!0,get:t[n]})},i.f={},i.e=e=>Promise.all(Object.keys(i.f).reduce(((t,n)=>(i.f[n](e,t),t)),[])),i.u=e=>(({78:"page_action-aggregate",147:"metrics-aggregate",193:"session_trace-aggregate",242:"session-manager",317:"jserrors-aggregate",348:"page_view_timing-aggregate",439:"async-api",729:"lazy-loader",786:"page_view_event-aggregate",873:"spa-aggregate",898:"ajax-aggregate"}[e]||e)+"."+{78:"64dc4751",147:"c2ad263a",193:"c0ef217a",242:"2a8d47d1",317:"017d6ea4",348:"ddd91465",439:"ad3273bd",729:"c8cd494b",786:"5a238c1f",873:"342172b1",875:"2c240adb",898:"666f66ea"}[e]+"-1.232.0.min.js"),i.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),e={},t="NRBA:",i.l=(n,r,o,a)=>{if(e[n])e[n].push(r);else{var s,c;if(void 0!==o)for(var u=document.getElementsByTagName("script"),d=0;d<u.length;d++){var f=u[d];if(f.getAttribute("src")==n||f.getAttribute("data-webpack")==t+o){s=f;break}}s||(c=!0,(s=document.createElement("script")).charset="utf-8",s.timeout=120,i.nc&&s.setAttribute("nonce",i.nc),s.setAttribute("data-webpack",t+o),s.src=n),e[n]=[r];var l=(t,r)=>{s.onerror=s.onload=null,clearTimeout(g);var i=e[n];if(delete e[n],s.parentNode&&s.parentNode.removeChild(s),i&&i.forEach((e=>e(r))),t)return t(r)},g=setTimeout(l.bind(null,void 0,{type:"timeout",target:s}),12e4);s.onerror=l.bind(null,s.onerror),s.onload=l.bind(null,s.onload),c&&document.head.appendChild(s)}},i.r=e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.j=71,i.p="https://js-agent.newrelic.com/",(()=>{var e={71:0,131:0};i.f.j=(t,n)=>{var r=i.o(e,t)?e[t]:void 0;if(0!==r)if(r)n.push(r[2]);else{var o=new Promise(((n,i)=>r=e[t]=[n,i]));n.push(r[2]=o);var a=i.p+i.u(t),s=new Error;i.l(a,(n=>{if(i.o(e,t)&&(0!==(r=e[t])&&(e[t]=void 0),r)){var o=n&&("load"===n.type?"missing":n.type),a=n&&n.target&&n.target.src;s.message="Loading chunk "+t+" failed.\n("+o+": "+a+")",s.name="ChunkLoadError",s.type=o,s.request=a,r[1](s)}}),"chunk-"+t,t)}};var t=(t,n)=>{var r,o,[a,s,c]=n,u=0;if(a.some((t=>0!==e[t]))){for(r in s)i.o(s,r)&&(i.m[r]=s[r]);if(c)c(i)}for(t&&t(n);u<a.length;u++)o=a[u],i.o(e,o)&&e[o]&&e[o][0](),e[o]=0},n=window.webpackChunkNRBA=window.webpackChunkNRBA||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})();var o={};(()=>{i.r(o);var e=i(2325),t=i(2919);const n=Object.values(e.D);function r(e){const r={};return n.forEach((n=>{r[n]=function(e,n){return!1!==(0,t.Mt)(n,"".concat(e,".enabled"))}(n,e)})),r}var a=i(2384),s=i(909),c=i(9252),u=i(8768),d=i(4329),f=i(1509),l=i(2650),g=i(2374),h=i(8610);class v extends f.W{constructor(e,t,n){let r=!(arguments.length>3&&void 0!==arguments[3])||arguments[3];super(e,t,n),this.hasAggregator=!1,this.auto=r,this.abortHandler,r&&(0,d.R)(e,n)}importAggregator(){if(this.hasAggregator||!this.auto)return;this.hasAggregator=!0;const e=async()=>{try{const{setupAgentSession:e}=await i.e(242).then(i.bind(i,2011));e(this.agentIdentifier);const{lazyLoader:t}=await i.e(729).then(i.bind(i,8110)),{Aggregate:n}=await t(this.featureName,"aggregate");new n(this.agentIdentifier,this.aggregator)}catch(e){(0,h.Z)("Downloading ".concat(this.featureName," failed..."),e),this.abortHandler?.()}};g.v6?e():(0,l.b)((()=>e()),!0)}}var p=i(2484),m=i(2053);class b extends v{static featureName=p.t9;constructor(n,r){let i=!(arguments.length>2&&void 0!==arguments[2])||arguments[2];if(super(n,r,p.t9,i),("undefined"==typeof PerformanceNavigationTiming||u.T)&&"undefined"!=typeof PerformanceTiming){const r=(0,t.OP)(n);r[p.Dz]=Math.max(Date.now()-r.offset,0),(0,l.K)((()=>r[p.qw]=Math.max((0,m.z)()-r[p.Dz],0))),(0,l.b)((()=>{const t=(0,m.z)();r[p.OJ]=Math.max(t-r[p.Dz],0),(0,c.p)("timing",["load",t],void 0,e.D.pageViewTiming,this.ee)}))}this.importAggregator()}}var w=i(9557),y=i(7022);class A extends w.w{constructor(e){super(e),this.aggregatedData={}}store(e,t,n,r,i){var o=this.getBucket(e,t,n,i);return o.metrics=function(e,t){t||(t={count:0});return t.count+=1,(0,y.D)(e,(function(e,n){t[e]=x(n,t[e])})),t}(r,o.metrics),o}merge(e,t,n,r,i){var o=this.getBucket(e,t,r,i);if(o.metrics){var a=o.metrics;a.count+=n.count,(0,y.D)(n,(function(e,t){if("count"!==e){var r=a[e],i=n[e];i&&!i.c?a[e]=x(i.t,r):a[e]=function(e,t){if(!t)return e;t.c||(t=_(t.t));return t.min=Math.min(e.min,t.min),t.max=Math.max(e.max,t.max),t.t+=e.t,t.sos+=e.sos,t.c+=e.c,t}(i,a[e])}}))}else o.metrics=n}storeMetric(e,t,n,r){var i=this.getBucket(e,t,n);return i.stats=x(r,i.stats),i}getBucket(e,t,n,r){this.aggregatedData[e]||(this.aggregatedData[e]={});var i=this.aggregatedData[e][t];return i||(i=this.aggregatedData[e][t]={params:n||{}},r&&(i.custom=r)),i}get(e,t){return t?this.aggregatedData[e]&&this.aggregatedData[e][t]:this.aggregatedData[e]}take(e){for(var t={},n="",r=!1,i=0;i<e.length;i++)t[n=e[i]]=j(this.aggregatedData[n]),t[n].length&&(r=!0),delete this.aggregatedData[n];return r?t:null}}function x(e,t){return null==e?function(e){e?e.c++:e={c:1};return e}(t):t?(t.c||(t=_(t.t)),t.c+=1,t.t+=e,t.sos+=e*e,e>t.max&&(t.max=e),e<t.min&&(t.min=e),t):{t:e}}function _(e){return{t:e,min:e,max:e,sos:e*e,c:1}}function j(e){return"object"!=typeof e?[]:(0,y.D)(e,D)}function D(e,t){return t}var E=i(6797),k=i(5526),S=i(2438);var T=i(6998),P=i(8544),N=i(6382);class I extends v{static featureName=N.t;constructor(e,n){let r=!(arguments.length>2&&void 0!==arguments[2])||arguments[2];super(e,n,N.t,r),g.il&&((0,t.OP)(e).initHidden=Boolean("hidden"===document.visibilityState),(0,T.N)((()=>(0,c.p)("docHidden",[(0,m.z)()],void 0,N.t,this.ee)),!0),(0,P.bP)("pagehide",(()=>(0,c.p)("winPagehide",[(0,m.z)()],void 0,N.t,this.ee))),this.importAggregator())}}const C=Boolean(g._A?.Worker),O=Boolean(g._A?.SharedWorker),R=Boolean(g._A?.navigator?.serviceWorker);let M,B,z;var q=i(6034);class W extends v{static featureName=q.t9;constructor(t,n){let r=!(arguments.length>2&&void 0!==arguments[2])||arguments[2];super(t,n,q.t9,r),function(e){if(!M){if(C){M=Worker;try{g._A.Worker=n(M,"Dedicated")}catch(e){o(e,"Dedicated")}if(O){B=SharedWorker;try{g._A.SharedWorker=n(B,"Shared")}catch(e){o(e,"Shared")}}else r("Shared");if(R){z=navigator.serviceWorker.register;try{g._A.navigator.serviceWorker.register=(t=z,function(){for(var e=arguments.length,n=new Array(e),r=0;r<e;r++)n[r]=arguments[r];return i("Service",n[1]?.type),t.apply(navigator.serviceWorker,n)})}catch(e){o(e,"Service")}}else r("Service");var t;return}r("All")}function n(e,t){return"undefined"==typeof Proxy?e:new Proxy(e,{construct:(e,n)=>(i(t,n[1]?.type),new e(...n))})}function r(t){g.v6||e("Workers/".concat(t,"/Unavailable"))}function i(t,n){e("Workers/".concat(t,"module"===n?"/Module":"/Classic"))}function o(t,n){e("Workers/".concat(n,"/SM/Unsupported")),(0,h.Z)("NR Agent: Unable to capture ".concat(n," workers."),t)}}((t=>(0,c.p)(q.xS,[t],void 0,e.D.metrics,this.ee))),this.importAggregator()}}new class{constructor(e){let t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:(0,k.ky)(16);this.agentIdentifier=t,this.sharedAggregator=new A({agentIdentifier:this.agentIdentifier}),this.features={},this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(b),Object.assign(this,(0,a.j)(this.agentIdentifier,e,e.loaderType||"agent")),this.start()}get config(){return{info:(0,t.C5)(this.agentIdentifier),init:(0,t.P_)(this.agentIdentifier),loader_config:(0,t.DL)(this.agentIdentifier),runtime:(0,t.OP)(this.agentIdentifier)}}start(){const t="features";try{const n=r(this.agentIdentifier),i=Array.from(this.desiredFeatures);i.sort(((t,n)=>e.p[t.featureName]-e.p[n.featureName])),i.forEach((t=>{if(n[t.featureName]||t.featureName===e.D.pageViewEvent){const e=(0,s.Z)(t.featureName);e.every((e=>n[e]))||(0,h.Z)("".concat(t.featureName," is enabled but one or more dependent features has been disabled (").concat((0,S.P)(e),"). This may cause unintended consequences or missing data...")),this.features[t.featureName]=new t(this.agentIdentifier,this.sharedAggregator)}})),(0,E.Qy)(this.agentIdentifier,this.features,t)}catch(e){(0,h.Z)("Failed to initialize all enabled instrument classes (agent aborted) -",e);for(const e in this.features)this.features[e].abortHandler?.();const n=(0,E.fP)();return delete n.initializedAgents[this.agentIdentifier]?.api,delete n.initializedAgents[this.agentIdentifier]?.[t],delete this.sharedAggregator,n.ee?.abort(),delete n.ee?.get(this.agentIdentifier),!1}}}({features:[b,I,W],loaderType:"lite"})})(),window.NRBA=o})();</script>
-<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no' http-equiv='Content-Type' name='viewport'>
-
-<title>
-DigitalMade | Software Development &amp; Consulting 
-</title>
-<meta content='We are specialized in software development, web applications.
-Working with cutting edge technologies we deliver high quality and tailored applications to our customers. ' name='description'>
-<link rel="stylesheet" media="all" href="assets/stylesheet_packs/bootstrap4-5f7853cd340137122cda2fa5515322d1baff433c5f856dacd18060d2f573c0b5.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="assets/stylesheet_packs/common_extras-15666aa6ae2412b539cdd6cbfbbcef680b3f76f1980a872485b30af237d0d37b.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="assets/stylesheet_packs/customer_extras-42fa01550c19ff3c9fde8fa3c662abf19b480907b63cd7a7cfc4d4b9ad1ef5f5.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="assets/stylesheet_packs/font-awesome-ac9059337bf9548c2ebcf1c62d6e4af970c813829d2edde3f0c1fef48a84c599.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="assets/customer/application-d512e7f7f40736eaacef6fc096984a1db49863a11e0f6900faa72520cc7e3919.css" data-turbolinks-track="true" />
-<style>
-  @font-face {
-    font-family: 'Icons';
-    src: url('pt-BR/assets/theme_asset_font_files/1'); /* IE9 Compat Modes */
-    src: url('pt-BR/assets/theme_asset_font_files/1%3F') format('embedded-opentype'),  /* IE6-IE8 */
-    url('pt-BR/assets/theme_asset_font_files/4') format('woff'),/* Pretty Modern Browsers */
-    url('') format('woff2'),
-    url('pt-BR/assets/theme_asset_font_files/3') format('truetype'),/* Safari, Android, iOS */
-    url('pt-BR/assets/theme_asset_font_files/2') format('svg');/* Legacy iOS */
-    font-weight: normal;
-    font-style: normal;
-  }
-</style>
-
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/override-digest-bf361677fc4471a0ec71f86cb41372d2.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/Icons-digest-36d8d2015afb21bb80470f38b4858873.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/logo_techbrands-digest-9d47540b295ea3c7af745f83a37c9c2e.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/main-css-digest-f479789a41e8e0b32da8f10166a32c94.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/shortcodes-digest-fa4c46087f3d6ba2f402e5c098e7d2f1.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/colors-digest-dc836ec609c5e47a2a34f0eea9c4b8da.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/custom-digest-f4c0a720d98b446739b1c0d8f777b328.css" data-turbolinks-track="true" />
-<link rel="stylesheet" media="all" href="pt-BR/assets/theme_assets/common-digest-e769dd3704f2efd6a261f9d7030eb34e.css" data-turbolinks-track="true" />
-
-<link href='images/apple_icon_57.png' rel='apple-touch-icon' sizes='57x57'>
-<link href='images/apple_icon_60.png' rel='apple-touch-icon' sizes='60x60'>
-<link href='images/apple_icon_72.png' rel='apple-touch-icon' sizes='72x72'>
-<link href='images/apple_icon_76.png' rel='apple-touch-icon' sizes='76x76'>
-<link href='images/apple_icon_114.png' rel='apple-touch-icon' sizes='114x114'>
-<link href='images/apple_icon_120.png' rel='apple-touch-icon' sizes='120x120'>
-<link href='images/apple_icon_144.png' rel='apple-touch-icon' sizes='144x144'>
-<link href='images/apple_icon_152.png' rel='apple-touch-icon' sizes='152x152'>
-<link href='images/apple_icon_180.png' rel='apple-touch-icon' sizes='180x180'>
-<link href='images/android_icon_192.png' rel='icon' sizes='192x192' type='image/png'>
-<link href='images/favicon_32.png' rel='icon' sizes='32x32' type='image/png'>
-<link href='images/favicon_96.png' rel='icon' sizes='96x96' type='image/png'>
-<link href='images/favicon_16.png' rel='icon' sizes='16x16' type='image/png'>
-<meta content='#ffffff' name='msapplication-TileColor'>
-<meta content='images/ms_icon_144.png' name='msapplication-TileImage'>
-<meta content='#ffffff' name='theme-color'>
-<!-- /http://www.favicon-generator.org/ -->
-<!-- /http://realfavicongenerator.net/ -->
-
-<noscript>
-  <div class='alert alert-danger text-center'><strong>Javascript - </strong>Habilite o javascript em seu navegador para poder logar e utilizar o site.</div>
-</noscript>
-
-<script>
-  document.addEventListener("turbolinks:load", function() {
-
-    function checkCookie(){
-      var cookieEnabled=(navigator.cookieEnabled)? true : false;
-      if (typeof navigator.cookieEnabled=="undefined" && !cookieEnabled){
-        document.cookie="testcookie";
-        cookieEnabled=(document.cookie.indexOf("testcookie")!=-1)? true : false;
-      }
-      return (cookieEnabled)? true:showCookieFail();
-    }
-
-    function showCookieFail(){
-      $("<div class='alert alert-danger text-center'><strong>Cookies - </strong>Habilite os cookies em seu navegador para poder logar e utilizar o site.</div>").prependTo('body');
-    }
-
-    checkCookie();
-
-  });
-</script>
-
-
-<!--[if lte IE 8]>
-    <script type="text/javascript">
-     location.assign("/browser-incompatible");
-    </script>
-<![endif]-->
-
-<meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="62llexhNnfXxRxfXgMVSeikjD+CKD8sApD5/jWUzGwyqGXSsiNZzhU9AktEIELpMSRTpdMnsEYdnf1gsa/+e6Q==" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digitalmade | Consultoria e engenharia de IA para empresas</title>
+<meta name="description" content="Ajudamos pequenas e médias empresas a se tornarem AI-first: mapeamos processos, construímos agentes e automações sob medida e treinamos sua equipe. Engenharia de software desde 2012.">
+<link rel="alternate" hreflang="pt-BR" href="https://www.digitalmade.com.br/">
+<link rel="alternate" hreflang="en" href="https://www.digitalmade.com.br/en.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Digitalmade | Consultoria e engenharia de IA">
+<meta property="og:description" content="Mapeamos seus processos e colocamos IA onde ela dá resultado.">
+<meta property="og:image" content="https://www.digitalmade.com.br/images/logo-mark-319.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon_32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple_icon_180.png">
+<link rel="preload" href="assets/fonts/opensans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
-<body class='home-index'>
-<!-- BEGIN core - home-index - ID 11--><!-- BEGIN layout - home - ID 16-->    
-<div class='body' data-turbolinks="false" data-spy="scroll" data-target="#menu">
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- BEGIN partial - header - ID 12--><div class="top-header d-none d-sm-block">
-    <div class="container">
-        <div class="pull-left">
-            <div class="header-item">
-                <i class="fa fa-envelope"></i>contato@digitalmade.com.br</div>
-            <div class="header-item">
-                <i class="fa fa-phone"></i>+55 11 3230-9290</div>
-        </div>
-        <div class="pull-right">
-            <ul class="brands brands-inline brands-tn brands-circle main">
-                <li>
-                    <a href="index.html#">
-                        <i class="fa fa-twitter"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="index.html#">
-                        <i class="fa fa-facebook"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="index.html#">
-                        <i class="fa fa-google-plus"></i>
-                    </a>
-                </li>
-            </ul>
-            <div class="header-item">
-                
-            </div>
-        </div>
-    </div>
-</div>
-<header>
-    <div class="sticky-wrapper">
-      <div class="navbar navbar-expand-lg navbar-light fixed-top bg-light navbar-digital px-4">
-        <div class="container">
-            <a class="menu-nav" href="index.html#menu-nav" id="mobile-nav"></a>
-            <div id="logo">
-                <a href="index.html#home-slider" id="goUp" title="DigitalMade | Web  Design">
-                    <img src="images/logo-2017.png">
-                </a>
-            </div>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            
-       
-            <nav class="collapse navbar-collapse" id="menu">
-                <ul id="menu-nav" class="nav ml-auto">
-					
-                    <li class="nav-item current d-none d-xl-inline-block">
-                        <a class="nav-link" href="index.html#home-slider" data-turbolinks="false">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#services" data-turbolinks="false">Serviços</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#work" data-turbolinks="false">Nosso Trabalho</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about" data-turbolinks="false">Quem Somos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#contact" data-turbolinks="false">Contato</a>
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link" href="en.html">EN</a>
-                    </li>
-                   <li class="nav-item ml-1">
-                      <a class="nav-link" href="index.html">PT</a>
-                    </li>
-                   <!-- <li class="nav-item">
-                        <a class="nav-link" href="/blogs/principal">Blog</a>
-                    </li> -->
-                    <li>
-
-                    </li>
-                    <li>
-                </ul>
-            </nav>
-        </div>
-    </div></div>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./"><img src="images/logo.svg" alt="digitalmade" width="200" height="44"></a>
+    <ul class="nav-links">
+      <li><a href="#como">Como trabalhamos</a></li>
+      <li><a href="#gierd">Caso Gierd</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <div class="lang" aria-label="Idioma"><span aria-current="true">PT</span><a href="en.html" hreflang="en" lang="en">EN</a></div>
+    <a class="btn btn-line" href="https://wa.me/5512996014111?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Digitalmade%20e%20gostaria%20de%20conversar%20sobre%20IA%20na%20minha%20empresa." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
 </header>
-<!-- END partial - header - ID 12-->
-    <!-- BEGIN partial - banner - ID 163--><div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
-    <ol class="carousel-indicators">
 
-        
-        <li data-target="#carousel-example-generic" data-slide-to="0" class=""></li>
-        
+<main id="conteudo">
 
-    </ol>
-    <div class="carousel-inner" role="listbox">
-         <div class="overlay">
-            
-                <div class="container">
-                  <div class="row">
-                    <div class="col-3 m-auto py-md-4">
-                        <img src="images/logo-vertical-white_3x.png" alt="Logo home" class="img-fluid">
-                    </div>
-                    <div class="col-9 m-auto text-right py-4" >
-                       
-                        <h1 class="display-2 title2"><strong>Software</strong> Development &amp; Consulting</h1>
-                    </div>
-                  </div>
-                    
-                
-            </div>
+  <section class="sheet" aria-labelledby="titulo">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <h1 id="titulo">Mapeamos seus processos. <span class="accent">Colocamos IA onde ela dá resultado.</span></h1>
+        <p class="lede">Consultoria e engenharia para pequenas e médias empresas se tornarem AI-first: diagnóstico, construção e treinamento, feitos pelas mesmas pessoas.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/5512996014111?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Digitalmade%20e%20gostaria%20de%20conversar%20sobre%20IA%20na%20minha%20empresa." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          <a class="link" href="mailto:contato@digitalmade.com.br">contato@digitalmade.com.br</a>
         </div>
-        
-        <div class="carousel-item active mt-5 pt-2 mt-sm-2">
-            <!-- BEGIN Banner - ID 15--><img src="images/welding.jpg" style='width:100%;'><!-- END Banner - ID 15-->
-        </div>
-        
+      </div>
 
-    </div>
-    <a class="left carousel-control" href="index.html#carousel-example-generic" role="button" data-slide="prev">
-        <span class="icon-prev" aria-hidden="true"></span>
-        <span class="sr-only">Previous</span>
-    </a>
-    <a class="right carousel-control" href="index.html#carousel-example-generic" role="button" data-slide="next">
-        <span class="icon-next" aria-hidden="true"></span>
-        <span class="sr-only">Next</span>
-    </a>
-</div><!-- END partial - banner - ID 163-->
-    
- 
-    
-<div class="page" id="services">
-    <div class="container">
-        <!-- Title Page -->
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="title-page">
-                    <h2 class="title">Serviços</h2>
-                    <h3 class="title-description">We are specialized in consulting and software solutions focused in web.</h3>
-                    <div class="page-description">
-                        <p>DigitalMade desenvolve soluções web, plataformas web, aplicativos para smartphones/tablets, desenvolvimento e design de frontend UI-UX/backend. Utilizamos tecnologias de vanguarda em infraestrutura e desenvolvimento para um serviço ininterrupto de sua aplicação.</p>
-                    </div>
-              </div>   
+      <div class="map" data-state="after">
+        <div class="map-head">
+          <div>
+            <h2>Pedido recebido pelo WhatsApp</h2>
+            <p class="note">Exemplo ilustrativo de um diagnóstico</p>
           </div>
+          <div class="switch" role="group" aria-label="Ver o processo">
+            <button type="button" value="before" aria-pressed="false">Hoje</button>
+            <button type="button" value="after" aria-pressed="true">Com IA</button>
+          </div>
+        </div>
+        <ol class="lane" aria-live="polite">
+          <li class="node"><span class="who">Cliente</span><span class="t">Envia o pedido pelo WhatsApp</span></li>
+          <li class="node manual"><span class="who">Equipe</span><span class="t">Digita o pedido no sistema</span><span class="after sr"> (substituído pelo agente)</span></li>
+          <li class="node agent"><span class="who"><span class="before">Equipe</span><span class="after">Agente de IA</span></span><span class="before">Confere o estoque à mão</span><span class="after">Lê o pedido, confere o estoque e registra</span></li>
+          <li class="node"><span class="who">Equipe</span><span class="before">Responde o cliente</span><span class="after">Aprova só as exceções</span></li>
+        </ol>
+        <p class="map-foot"><span class="tb">Desenhado à mão por Digitalmade</span>Cada empresa tem seus próprios processos. O diagnóstico começa por eles, não pela ferramenta.</p>
       </div>
-        <!-- End Title Page -->
-        <div class="row">
-            <h3 class="pl-3">Algumas tecnologias que utilizamos</h3>
-            <div class="col-lg-12 d-flex text-center">
-                <div class="title-page">
-
-
-                    <div class="item d-inline-flex p-3">
-                        <img class="logo_techbrands html" src="images/blank.gif" alt="Blank">
-                    </div>
-                    <div class="item d-inline-flex p-3">
-                        <img class="logo_techbrands css3" src="images/blank.gif" alt="Blank">
-                    </div>
-                    <div class="item d-inline-flex p-3">
-                        <img class="logo_techbrands rails" src="images/blank.gif" alt="Blank">
-                    </div>
-                    <div class="item d-inline-flex p-3">
-                        <img class="logo_techbrands jquery" src="images/blank.gif" alt="Blank">
-                    </div>
-                    <div class="item d-inline-flex p-3">
-                        <img class="logo_techbrands nodejs" src="images/blank.gif" alt="Blank">
-                    </div>
-                    <div class="item d-inline-flex  p-3">
-                        <img class="logo_techbrands mongo" src="images/blank.gif" alt="Blank">
-                    </div>
-                    <div class="item d-inline-flex p-3">
-                        <img class="logo_techbrands mysql" src="images/blank.gif" alt="Blank">
-                    </div>
-                    <div class="item d-inline-flex p-3">
-                        <img class="logo_techbrands git" src="images/blank.gif" alt="Blank">
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-
-        <div class="row margin-40">
-            <div class="col-lg-4">
-                <h3>Características</h3>
-            </div>
-        </div>
-        <div id="spec-area">
-            <div class="row m-2">
-                <div class="col-lg-1" id="product_specs">
-                    <ul>
-                        <li>
-                            <a href="index.html">
-                                <span class="font-icon-ok-circle"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h3>Qualidade</h3>
-                </div>
-                <div class="col-lg-8">
-                    <p>Utilizamos sempre as melhores práticas em engenharia de software oferecendo um produto de alta qualidade. Através de varias técnicas de teste continuo garantimos a qualidade do software mesmo após atualizações e modificações.</p>
-                </div>
-            </div>
-            <div class="row m-2">
-                <div class="col-lg-1" id="product_specs">
-                    <ul>
-                        <li>
-                            <a href="index.html">
-                                <span class="font-icon-viewport"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h3>Responsividade</h3>
-                </div>
-                <div class="col-lg-8">
-                    <p>Um website responsivo adapta sua exibição para o ambiente de visualização, proporcionando excelente experiência em vários tipos de dispositivos.</p>
-                </div>
-            </div>
-            <div class="row m-2">
-                <div class="col-lg-1" id="product_specs">
-                    <ul>
-                        <li>
-                            <a href="index.html">
-                                <span class="font-icon-dashboard"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h3>Performance</h3>
-                </div>
-                <div class="col-lg-8">
-                    <p>Servidores de alta performance espelhados em mais de uma localidade proporcionando velocidade no acesso.</p>
-                </div>
-            </div>
-            <div class="row m-2">
-                <div class="col-lg-1" id="product_specs">
-                    <ul>
-                        <li>
-                            <a href="index.html">
-                                <span class="font-icon-ban-chart"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h3>Escalabilidade</h3>
-                </div>
-                <div class="col-lg-8">
-                    <p>Conforme sua necessidade nossos produtos são fácilmente escaláveis (infraestrutura e software), crescendo conforme você também cresce.</p>
-                </div>
-            </div>
-            <div class="row m-2">
-                <div class="col-lg-1" id="product_specs">
-                    <ul>
-                        <li>
-                            <a href="index.html">
-                                <span class="font-icon-time"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h3>Disponibilidade</h3>
-                </div>
-                <div class="col-lg-8">
-                    <p>Disponibilidade do sistema/website 24 horas por dia, 7 dias por semana, sem interrupção em qualquer lugar que você esteja.</p>
-                </div>
-            </div>
-            <div class="row m-2">
-                <div class="col-lg-1" id="product_specs">
-                    <ul>
-                        <li>
-                            <a href="index.html">
-                                <span class="font-icon-cogs"></span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h3 style="line-height: 70px; margin-left: 15px;">Gerenciamento</h3>
-                </div>
-                <div class="col-lg-8">
-                    <p>Através de sistemas de monitoramento nós cuidamos do seu aplicativo todo o tempo.</p>
-                </div>
-            </div>
-        </div>
-        <div class="sep">
-            <span class="separator"></span>
-        </div>
-        <!-- Services Boxes -->
-        <div class="row" id="process">
-            <div class="col-lg-12">
-                <h3>O Processo</h3>
-                <p>Todos os projetos de desenvolvimento de software seguem o princípio de prototipação e produto mínimo viável, que é, através de uma análise preliminar a construção de um protótipo inicial com o escopo de funcionalidades reduzido, e a partir desse produto inicial chegar ao produto final.</p>
-            </div>
-            <div class="col">
-                <div class="services-box">
-                    <div class="icon">
-                        <span class="font-icon-map"></span>
-                    </div>
-                    <h3>Planejamento</h3>
-                </div>
-            </div>
-            <div class="col">
-                <div class="services-box">
-                    <div class="icon">
-                        <span class="font-icon-beaker"></span>
-                    </div>
-                    <h3>Desenvolvimento</h3>
-                </div>
-            </div>
-            <div class="col">
-                <div class="services-box">
-                    <div class="icon">
-                        <span class="font-icon-play"></span>
-                    </div>
-                    <h3>Implementação Entrega</h3>
-                </div>
-            </div>
-            <div class="col">
-                <div class="services-box">
-                    <div class="icon">
-                        <span class="font-icon-cogs"></span>
-                    </div>
-                    <h3>Gerenciamento Suporte</h3>
-                </div>
-            </div>
-            <div class="col">
-                <div class="services-box">
-                    <div class="icon">
-                        <span class="fa fa-line-chart"></span>
-                    </div>
-                    <h3>Resultados</h3>
-                </div>
-            </div>
-        </div>
+      <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){var m=document.currentScript.previousElementSibling;m.setAttribute("data-state","before");m.querySelectorAll(".switch button").forEach(function(b){b.setAttribute("aria-pressed",String(b.value==="before"))})}</script>
     </div>
-    <!-- End Services Boxes -->
-    <!-- End Services Section -->
-    <div class="big-quote page-alternate">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <p>When you're a carpenter making a beautiful chest of drawers, you're not going to use a piece of plywood on the back, even though it faces the wall and nobody will ever see it. You'll know it's there, so you're going to use a beautiful piece of wood on the back. For you to sleep well at night, the aesthetic, the quality, has to be carried all the way through.<span>Steve Jobs</span>
-                    </p>
-                    <span class="font-icon-blockquote"></span>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- Our Work Section -->
-<div class="page" id="work">
-    <div class="container">
-        <!-- Title Page -->
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="title-page">
-                    <h2 class="title">Nosso Trabalho</h2>
-                    
-                </div>
-            </div>
-        </div>
-        <!-- End Title Page -->
-        <!-- Portfolio Projects -->
-        <section id="projects">
-   
-                <div class="row">
-                    <div class="col-lg-3 mb-3 text-center mx-auto">
- 
-                   
-                        <a href='index.html#' data-toggle="modal" data-target="#sellu">
-                            <img class="thumbs" alt="" src="images/sellu_thumb.png">
-                        </a>
-                    </div>
-                    <div class="col-lg-3 mb-3 text-center mx-auto">
- 
-                   
-                        <a href='index.html#' data-toggle="modal" data-target="#vinhos-de-bicicleta">
-                            <img class="thumbs" alt="Desenvolvimento de Sistema E-Commerce especifico para o segmento de bebidas. Criação da Identidade visual do website." src="images/vinhos_thumb.jpg">
-                        </a>
-                    </div>
-                    
-                  
-                    <div class="col-lg-3 mb-3 text-center mx-auto">
-                        <a href='index.html#' data-toggle="modal" data-target="#espaco-da-anita">
-                            <img class="thumbs keeplay_thumb" alt="Reformulação Logotipo, Identidade visual, Branding, Sistema Web de gestão de agenda, eventos e conteúdo." src="images/espaco_thumb.png">
-                        </a>
-                    </div>
-                    <div class="col-lg-3 mb-3 text-center mx-auto">
-                        <a href='index.html#' data-toggle="modal" data-target="#bfbank">
-                            <img class="thumbs" alt="Desenvolvimento de sistema de um Banco virtual para realizar transações entre correntistas, além da Identidade visual web." src="images/bfbank_thumb.jpg">
-                        </a>
-                    </div>
-                    <div class="col-lg-3 mb-3 text-center mx-auto">
-                        <a href='index.html#' data-toggle="modal" data-target="#iteleport">
-                            <img class="thumbs" alt="Desenvolvimento de API Rest e plataforma com infraestrutura de gestão de usuários, vendas." src="images/thumb-site-iteleport.png">
-                        </a>
-                    </div>
-                
-                    
-                  
-                    <div class="col-lg-3 mb-3 text-center mx-auto">
-                        <a href='index.html#' data-toggle="modal" data-target="#temperminas">
-                            <img class="thumbs" alt="Desenvolvimento de sistema de cotação de preços e identidade visual do website." src="images/temperminas_thumb.png">
-                        </a>
-                    </div>
-                </div>
-            
+  </section>
 
-        </section>
-
-    </div>
-</div>
-<!-- End Portfolio Projects -->
-<!-- End Our Work Section -->
-<!-- Big Blockquote -->
-<div class="big-quote page">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <p>Proporcionamos uma abordagem pessoal e eficiente em cada projeto que trabalhamos, entregando soluções que gerem valor aos nossos clientes.</p>
-                <span class="font-icon-blockquote"></span>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- End Big Blockquote -->
-<!-- About Section -->
-<div class="page-alternate" id="about">
-    <div class="container">
-        <!-- Title Page -->
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="title-page">
-                    <h2 class="title">Quem Somos</h2>
-                </div>
-            </div>
-        </div>
-        <!-- End Title Page -->
-        <div class="row margin-40">
-            <div class="col-lg-8">
-                <h3>Digital Hand Made e nossa cultura</h3>
-                <h5>Porque digital hand made?</h5>
-                <p>Hand made (feito a mão) significa o cuidado com os detalhes, cada peça feita de maneira exclusiva, e é dessa maneira que trabalhamos, tratando cada projeto como uma peça exclusiva para que sua ideia possa se materializar.</p>
-            </div>
-            <div class="col-lg-4">
-                <img src="images/logo-with-lines_3x.png" alt="Dmade bg bw370 270">
-            </div>
-        </div>
-        <div class="sep">
-            <span class="separator"></span>
-        </div>
-        <!-- People -->
-    </div>
-</div>
-<!-- Contact Section -->
-<div class="page" id="contact">
-    <div class="container">
-        <!-- Title Page -->
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="title-page">
-                    <h2 class="title">Contato</h2>
-                    <h3 class="title-description">Aguardamos seu contato!</h3>
-                    <div class="page-description">
-                        <p>Envie-nos um e-mail ou contate-nos pelo telefone para uma conversa sem compromisso a respeito de nossos serviços e preços. Ficaremos felizes em atendê-lo</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- End Title Page -->
-        <!-- Contact Form -->
-        <div class="row">
-            <div class="col-lg-8">
-                <div id="message_field"></div>
-            </div>
-        </div>
-        <div class="row">
-            
-            <div class="col-lg-12">
-                <div class="contact-details">
-                    <h3>informações de contato</h3>
-                    <ul>
-                        <li>
-                            <a href="index.html#">contato@digitalmade.com.br</a>
-                        </li>
-                        <li>+55 (12) 99601-4111</li>
-                        <li>+55 11 3230-9290</li>
-                        <li>DigitalMade Tecnologia e Serviços Online<br>São José dos campos<br>
-                            <br>SP - Brasil<br>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <!-- End Services Form -->
-        <!-- End Contact Section -->
-        <!-- Socialize -->
-        <div class="page" id="social-area">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <nav id="social">
-                            <ul>
-                                <li>
-                                    <a href="https://www.facebook.com/dmadesolutions" target="_blank" title="Follow Me on Facebook">
-                                        <span class="fa fa-facebook"></span>
-                                    </a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- End Socialize -->
-        <!-- Footer -->
-    </div>
-    <footer>
-        <p class="credits">2012-2023 DigitalMade Tecnologia e Serviços Online LTDA - Todos os direitos reservados - CNPJ - 027.369.747/0001-78</p>
-        <!-- <p class="credits" style="font-size: 10px;padding: 0;">Template based on <a href="http://www.alessioatzeni.com/"> Alessio Atzeni </a>template</p> -->
-        <!-- End Footer -->
-        <!-- Back To Top -->
-        <a href="index.html#" id="back-to-top" style="display: block;">
-            <i class="fa fa-chevron-up">
-                <!-- End Back to Top -->
-            </i>
-        </a>
-    </footer>
-</div>
-
-
-
-    <!-- BEGIN partial - footer - ID 13--><!-- END partial - footer - ID 13-->
-</div>
-
-<!-- END layout - home - ID 16-->
-
-
- <!-- Modal -->
-<div class="modal" id="vinhos-de-bicicleta" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content ">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLongTitle">Vinhos de Bicicleta</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
+  <section class="band" aria-labelledby="problema">
+    <div class="wrap problem">
+      <div class="head">
+        <h2 id="problema">Todo mundo fala de IA. Pouca gente sabe por onde começar.</h2>
+        <p class="lede">Entre tanta ferramenta nova e tanta promessa, fica difícil separar o que serve para o seu negócio do que é só moda.</p>
       </div>
-      <div class="modal-body p-0">
-        <img src="images/vinhos_full_1.jpg" class='img-fluid'/>
-      </div>
-      <div class="modal-footer">
-        Sistema ecommerce com pagamentos recorrentes, design página.
-        <br>
-        <a href='https://www.vinhosdebicicleta.com.br' target="_blank">
-        www.vinhosdebicicleta.com.br
-        </a>
+      <div>
+        <ul class="questions">
+          <li>Qual ferramenta usar, e quanto ela custa de verdade?</li>
+          <li>Onde a IA economiza tempo aqui dentro, e onde ela só atrapalha?</li>
+          <li>Como ligar isso ao sistema, às planilhas e ao WhatsApp que já usamos?</li>
+          <li>Como a equipe vai aprender sem parar a operação?</li>
+        </ul>
+        <p class="answer">Respondemos essas perguntas olhando para a sua empresa, não para a ferramenta da moda.</p>
       </div>
     </div>
+  </section>
+
+  <section class="band rule-top" id="como" aria-labelledby="como-titulo">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="como-titulo">Como trabalhamos</h2>
+        <p class="lede">Três etapas, feitas pelas mesmas pessoas do começo ao fim.</p>
+      </div>
+      <ol class="stages">
+        <li class="stage">
+          <h3>Diagnóstico</h3>
+          <p class="sub">Primeiro entender, depois construir</p>
+          <p>Conversamos com você e com a equipe, mapeamos os processos e apontamos onde a IA traz ganho real, e onde não vale a pena. Você sai com um plano claro do que fazer primeiro.</p>
+        </li>
+        <li class="stage">
+          <h3>Construção</h3>
+          <p class="sub">Agentes, automações e software sob medida</p>
+          <p>Construímos as soluções e ligamos tudo ao que você já usa. Por exemplo:</p>
+          <ul class="examples">
+            <li>Atendimento no WhatsApp que tira dúvidas e agenda horários</li>
+            <li>Leitura automática de pedidos, notas e documentos</li>
+            <li>Integração entre sistemas, planilhas e e-mail</li>
+            <li>Relatórios e respostas redigidos a partir dos seus dados</li>
+          </ul>
+        </li>
+        <li class="stage">
+          <h3>Treinamento</h3>
+          <p class="sub">Sua equipe trabalhando AI-first</p>
+          <p>Ensinamos sua equipe a usar ferramentas como Claude, ChatGPT e Copilot no dia a dia, com os casos reais da empresa, para que vocês sigam sem depender de nós.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band sheet" id="gierd" aria-labelledby="gierd-titulo">
+    <div class="wrap">
+      <div class="case-intro">
+        <div class="head">
+          <img class="case-logo" src="images/logos/gierd.svg" alt="Gierd" width="104" height="36">
+          <h2 id="gierd-titulo">Gierd · Datahub</h2>
+          <p class="lede">Uma plataforma de integração de dados em que novas integrações são escritas por agentes de IA.</p>
+          <p>A <a href="https://www.gierd.com/" target="_blank" rel="noopener">Gierd</a> é uma plataforma americana que ajuda marcas e revendedores a vender em marketplaces online. Para isso, ela precisa reunir dados de pedidos, vendas e anúncios de vários marketplaces, cada um com a sua própria API.</p>
+          <p>Antes, esse trabalho dependia de scripts, um orquestrador e uma ferramenta de sincronização separados: muitas peças, e falhas difíceis de rastrear. Projetamos e construímos o Datahub, um único serviço que conecta os marketplaces, arquiva cada resposta antes de qualquer processamento e organiza os dados para a operação e para análise.</p>
+        </div>
+        <dl class="meta">
+          <div><dt>Cliente</dt><dd>Gierd, Estados Unidos</dd></div>
+          <div><dt>Nosso papel</dt><dd>Arquitetura e desenvolvimento</dd></div>
+          <div><dt>Marketplaces</dt><dd>Amazon, Amazon Ads, eBay, Walmart e Target</dd></div>
+          <div><dt>Tecnologia</dt><dd>Ruby on Rails, PostgreSQL, S3, BigQuery, agentes de IA (Claude) e MCP</dd></div>
+        </dl>
+      </div>
+
+      <figure class="diagram">
+        <svg class="dg" viewBox="0 0 1000 400" role="img" aria-labelledby="dg-t">
+          <title id="dg-t">Fluxo do Datahub: marketplaces enviam dados para o Datahub, que arquiva, unifica e organiza os dados e alimenta as análises; agentes de IA criam os conectores e operam o sistema via MCP.</title>
+          <defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8z" fill="#1e130f"/></marker>
+          <marker id="aht" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8z" fill="#007382"/></marker></defs>
+          <g font-size="15" font-weight="600" fill="#1e130f">
+            <text x="0" y="14" font-size="13" font-weight="700" fill="#6f6d72">Marketplaces</text>
+            <g fill="#fff" stroke="#1e130f" stroke-width="1.5">
+              <rect x="0" y="28" width="170" height="40"/><rect x="0" y="78" width="170" height="40"/><rect x="0" y="128" width="170" height="40"/><rect x="0" y="178" width="170" height="40"/><rect x="0" y="228" width="170" height="40"/>
+            </g>
+            <text x="14" y="54">Amazon</text><text x="14" y="104">Amazon Ads</text><text x="14" y="154">eBay</text><text x="14" y="204">Walmart</text><text x="14" y="254">Target</text>
+            <g stroke="#1e130f" stroke-width="1.5" fill="none"><path d="M170 48H215V248H170"/><path d="M170 98H215M170 148H215M170 198H215"/></g>
+            <path d="M215 148H268" stroke="#1e130f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+            <rect x="270" y="28" width="430" height="240" fill="#fff" stroke="#1e130f" stroke-width="3"/>
+            <text x="290" y="58" font-size="18" font-weight="700">Datahub</text>
+            <g fill="#fbfdfd" stroke="#1e130f" stroke-width="1.5"><rect x="290" y="76" width="390" height="48"/><rect x="290" y="140" width="390" height="48"/><rect x="290" y="204" width="390" height="48"/></g>
+            <text x="306" y="98">1. Arquivo bruto (S3)</text><text x="306" y="116" font-size="13" font-weight="400" fill="#4d4743">cada resposta é gravada antes de tudo</text>
+            <text x="306" y="162">2. Registros unificados</text><text x="306" y="180" font-size="13" font-weight="400" fill="#4d4743">um formato para todos os marketplaces</text>
+            <text x="306" y="226">3. Tabelas por marketplace</text><text x="306" y="244" font-size="13" font-weight="400" fill="#4d4743">dados tipados para a operação</text>
+            <g stroke="#1e130f" stroke-width="1.5" fill="none" marker-end="url(#ah)"><path d="M485 124V138"/><path d="M485 188V202"/></g>
+            <path d="M700 100H798" stroke="#1e130f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+            <rect x="800" y="70" width="200" height="60" fill="#fff" stroke="#1e130f" stroke-width="1.5"/>
+            <text x="816" y="96">BigQuery</text><text x="816" y="116" font-size="13" font-weight="400" fill="#4d4743">análises entre marketplaces</text>
+            <path d="M702 210H798" stroke="#1e130f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
+            <rect x="800" y="180" width="200" height="60" fill="#fff" stroke="#1e130f" stroke-width="1.5"/>
+            <text x="816" y="206">Envio aos marketplaces</text><text x="816" y="226" font-size="13" font-weight="400" fill="#4d4743">produtos, preços e estoque</text>
+            <rect x="270" y="318" width="250" height="72" fill="#00a3b7"/>
+            <text x="286" y="346" fill="#06262c" font-weight="700">Agentes de IA</text><text x="286" y="368" font-size="13" font-weight="400" fill="#06262c">escrevem e revisam os conectores</text>
+            <path d="M395 316V272" stroke="#007382" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
+            <rect x="560" y="318" width="250" height="72" fill="#fff" stroke="#00a3b7" stroke-width="2"/>
+            <text x="576" y="346" font-weight="700">Servidor MCP</text><text x="576" y="368" font-size="13" font-weight="400" fill="#4d4743">o Claude consulta e opera o sistema</text>
+            <path d="M650 316V272" stroke="#007382" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
+          </g>
+        </svg>
+        <ol class="dg-mobile">
+          <li><b>Marketplaces</b><span>Amazon, Amazon Ads, eBay, Walmart e Target</span></li>
+          <li class="core"><b>Datahub</b><span>1. Arquivo bruto (S3): cada resposta é gravada antes de tudo</span><span>2. Registros unificados: um formato para todos os marketplaces</span><span>3. Tabelas por marketplace: dados tipados para a operação</span></li>
+          <li><b>Saídas</b><span>BigQuery, para análises entre marketplaces</span><span>Envio aos marketplaces: produtos, preços e estoque</span></li>
+        </ol>
+        <div class="dg-mobile dg-ai"><p class="dg-note">Atuam sobre o Datahub</p><ul><li class="ai"><b>Agentes de IA</b><span>escrevem e revisam os conectores</span></li> <li class="ai-line"><b>Servidor MCP</b><span>o Claude consulta e opera o sistema</span></li></ul></div>
+        <figcaption>Arquitetura simplificada do Datahub. Em teal, as partes feitas e operadas com IA.</figcaption>
+      </figure>
+
+      <div class="agents">
+        <div>
+          <h3>Integrações escritas por agentes de IA</h3>
+          <p>A parte mais trabalhosa de uma integração é repetitiva: ler a documentação de cada API, escrever o conector, testar, repetir. No Datahub, esse trabalho é feito por agentes de IA que seguem as regras de arquitetura do projeto.</p>
+          <p>É o mesmo jeito de trabalhar que levamos para empresas de qualquer tamanho.</p>
+        </div>
+        <ol class="flow-steps">
+          <li><div><b>A especificação da API é a fonte</b><span>Endereços, paginação e campos vêm da documentação oficial do marketplace, não de suposições.</span></div></li>
+          <li><div><b>Um agente escreve o conector</b><span>Cliente da API, extrator e testes, sempre no mesmo padrão.</span></div></li>
+          <li><div><b>Um agente revisor confere</b><span>O gerador roda a revisão de código e os testes automaticamente.</span></div></li>
+          <li><div><b>A IA também opera o sistema</b><span>Pelo servidor MCP, o Claude consulta o estado das sincronizações e dispara reprocessamentos.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="sobre" aria-labelledby="sobre-titulo">
+    <div class="wrap about">
+      <div class="head">
+        <h2 id="sobre-titulo">Engenharia feita à mão, desde 2012</h2>
+        <p>Digitalmade vem de <i>digital hand made</i>. Feito à mão é cuidado com os detalhes: cada projeto tratado como uma peça única, pensado para o jeito que a sua empresa funciona.</p>
+        <p>Somos engenheiros de software. Quem faz o diagnóstico é quem escreve o código e quem treina a sua equipe. E até a parte que ninguém vê recebe o mesmo cuidado da parte que todo mundo vê.</p>
+      </div>
+      <ul class="principles">
+        <li><b>Valor antes da tecnologia</b><span>Começamos pelo problema do seu negócio, nunca pela ferramenta.</span></li>
+        <li><b>Construímos, não só aconselhamos</b><span>Toda recomendação pode ser implementada pelo mesmo time.</span></li>
+        <li><b>Sem promessa mágica</b><span>Falamos com honestidade sobre o que a IA faz bem e o que ela ainda não faz.</span></li>
+        <li><b>Sua equipe sai mais forte</b><span>Documentação e treinamento para vocês seguirem sozinhos.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="rule-top" aria-label="Projetos anteriores">
+    <div class="wrap past">
+      <p>Antes da IA, construímos plataformas web, sistemas e marcas. Mudamos o foco; a engenharia continua a mesma.</p>
+      <ul class="logos">
+        <li><img src="images/logos/iteleport.png" alt="iTeleport" loading="lazy"></li>
+        <li><img src="images/logos/sellu.png" alt="Sellu" loading="lazy"></li>
+        <li><img src="images/logos/vinhos.png" alt="Vinhos de Bicicleta" loading="lazy"></li>
+        <li><img src="images/logos/temperminas.png" alt="Temperminas" loading="lazy"></li>
+        <li><img src="images/logos/espaco.png" alt="Espaço da Anita" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact band" id="contato" aria-labelledby="contato-titulo">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="contato-titulo">Vamos mapear o seu processo?</h2>
+        <p class="lede">Uma conversa sem compromisso sobre onde a IA pode ajudar a sua empresa. Sem jargão e sem apresentação de vendas.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/5512996014111?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Digitalmade%20e%20gostaria%20de%20conversar%20sobre%20IA%20na%20minha%20empresa." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+        </div>
+      </div>
+      <ul class="channels">
+        <li><span class="k">E-mail</span><a href="mailto:contato@digitalmade.com.br">contato@digitalmade.com.br</a></li>
+        <li><span class="k">WhatsApp</span><a href="https://wa.me/5512996014111" target="_blank" rel="noopener">+55 (12) 99601-4111</a></li>
+        <li><span class="k">Telefone</span><a href="tel:+551132309290">+55 (11) 3230-9290</a></li>
+        <li><span class="k">Onde</span><span>São José dos Campos, SP</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>© 2012–2026 DigitalMade Tecnologia e Serviços Online LTDA · CNPJ 27.369.747/0001-78</p>
+    <p><a href="en.html" hreflang="en" lang="en">English version</a></p>
   </div>
-</div>
-
-
- <!-- Modal -->
-<div class="modal" id="espaco-da-anita" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content ">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLongTitle">Espaço da Anita</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body p-0">
-        <img src="images/espaco_full_1.jpg" class='img-fluid'/>
-      </div>
-      <div class="modal-footer">
-        Design logotipo, identidade visual, website e sistema de gerenciamento de agenda.
-
-      </div>
-    </div>
-  </div>
-</div>
-
- <!-- Modal -->
-<div class="modal" id="temperminas" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content ">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLongTitle">Temperminas</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body p-0">
-        <img src="images/temperminas_full.jpg" class='img-fluid'/>
-      </div>
-      <div class="modal-footer">
-       Website e sistema de cálculo de projetos de vidros temperados.
-<a href='http://www.temperminas.com' target="_blank">
-        www.temperminas.com
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Modal -->
-<div class="modal" id="bfbank" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content ">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLongTitle">BFBank</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body p-0">
-        
-      </div>
-      <div class="modal-footer">
-        Sistema de banco virtual, identidade visual, conceito de negócio.
-
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-<!-- Modal -->
-<div class="modal" id="sellu" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content ">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLongTitle">Sellu ECommerce Platform</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body p-0">
-         <img src="images/sellu_full.png" class='img-fluid'/>
-      </div>
-      <div class="modal-footer">
-        Identidade visual, sistema, modelo de negócio
-      </div>
-    </div>
-  </div>
-</div>
-
-
- <!-- Modal -->
-<div class="modal" id="iteleport" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content ">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLongTitle">iTeleport</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body p-0">
-        <img src="images/iteleport-preview.jpg" class='img-fluid'/>
-      </div>
-      <div class="modal-footer">
-       Sistema web da plataforma iTeleport, com API Rest e integração com o ecosistema de geração de tours virtuais.
-<a href='http://www.iteleport.com.br' target="_blank">
-        www.iteleport.com.br
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- END core - home-index - ID 11-->
-
-<script src="assets/library_packs/jquery-1874f468a4a79194e03bee5ffe85b20447ffb58fade1a16fd79ad61ec5ee73da.js" data-turbolinks-eval="false"></script>
-<script src="assets/library_packs/bootstrap4-5ed19176ccb3ca1c218d98042aef5273e086648b19ad1cf73a94783269b39d8e.js" data-turbolinks-eval="false"></script>
-<script src="assets/library_packs/common_extras-ab77d144df3713d52ed6e5419f8c8a1f901151eea458aa4f337c51d929393aec.js" data-turbolinks-eval="false"></script>
-<script src="assets/library_packs/customer_extras-de6583a62f606051d09efc06396eb8720df7ad8fcdc283ddc5e43b3b225068c3.js" data-turbolinks-eval="false"></script>
-<script src="assets/customer/application-3ba472b4dfbbde72f09b0a3628c0e0dd4a124b5a9c482c88c86c526998cdc3fe.js" data-turbolinks-eval="false"></script>
-
-<script src="pt-BR/assets/theme_assets/main-js-digest-42ad0014ac48cd61368491663780cac8.js" data-turbolinks-track="true"></script>
-
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-  ga('create', 'UA-44193999-1', 'auto');
-  
-  document.addEventListener('turbolinks:load', function(event) {
-    if (typeof ga === 'function') {
-      ga('set', 'location', event.data.url);
-      ga('send', 'pageview');
-    }
-  });
-</script>
-
+</footer>
 </body>
 </html>
